@@ -1,0 +1,66 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. How SHRDLU connects sentences to a world"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. What earlier systems reveal about the design"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Representing English constructions"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Reading the Lisp substrate"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Executing the grammar with PROGRAMMAR"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Deduction as programmable search"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. A world that gives sentences consequences"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. From sentence structure to situated meaning"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A. Navigating the grammar feature index"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B. Reading parser output"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Appendix C. Inspecting world rules"
+  },
+  {
+    "file": "docs/app-d.md",
+    "title": "Appendix D. Following one noun-group routine"
+  },
+  {
+    "file": "docs/app-e.md",
+    "title": "Appendix E. Lexicon entries on both sides of interpretation"
+  },
+  {
+    "file": "docs/app-f.md",
+    "title": "Appendix F. Inspecting the conversational world state"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Sources and scope"
+  }
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 204" role="img" aria-labelledby="title desc">
+<title id="title">Ground an instruction before applying it</title><desc id="desc">Parse a sentence, resolve its referents using the world state, and verify the action's preconditions before changing the world.</desc>
+<rect width="620" height="204" rx="15" fill="#eef7f8"/>
+<g fill="#fff" stroke="#236469" stroke-width="2"><rect x="20" y="35" width="160" height="65" rx="8"/><rect x="230" y="35" width="160" height="65" rx="8"/><rect x="440" y="35" width="160" height="65" rx="8"/><rect x="230" y="132" width="160" height="51" rx="8"/></g>
+<g fill="none" stroke="#236469" stroke-width="2.5"><path d="M180 68h50m-8-6 8 6-8 6M390 68h50m-8-6 8 6-8 6M310 132v-32m-6 8 6-8 6 8M520 100v57H390m8-6-8 6 8 6"/></g>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#173639" text-anchor="middle"><text x="100" y="73">Parse input</text><text x="310" y="73">Resolve the names</text><text x="520" y="73">Check and apply</text><text x="310" y="163">World state</text></g></svg>
